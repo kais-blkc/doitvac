@@ -1,4 +1,4 @@
-# doitvac («Цели»)
+# DoItVac
 
 > Обновлено: 2026-12-15
 
@@ -7,7 +7,7 @@
 Личное минималистичное Android-приложение для отслеживания прогресса целей (страницы, км, часы, своя единица). Локальное: без бэкенда и аккаунтов.
 
 - Flutter 3.50.1 (brew cask), Dart 3.14, drift (SQLite), Riverpod 3, flutter_local_notifications 23, shared_preferences. Шрифт Onest лежит в `assets/fonts/`.
-- `applicationId`: `com.doitvac.doitvac`, версия в `pubspec.yaml` (сейчас `1.1.1+3`).
+- `applicationId`: `com.doitvac.doitvac`, версия в `pubspec.yaml` (сейчас `1.1.2+4`).
 - Дизайн: https://claude.ai/artifact/8WrVHU6Abo2GezPupAH3aN, артборд «B + C. Итог» (`project/BC.dc.html`).
 - Репозиторий: https://github.com/kais-blkc/doitvac, ветка `main`. README в двух версиях: `README.md` (en) и `README.ru.md`, править синхронно.
 

@@ -57,7 +57,7 @@ class _AppState extends ConsumerState<App> {
         ),
     };
     return MaterialApp(
-        title: 'Цели',
+        title: 'DoItVac',
         debugShowCheckedModeBanner: false,
         theme: appTheme(light),
         darkTheme: appTheme(dark),

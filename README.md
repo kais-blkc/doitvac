@@ -1,6 +1,6 @@
 **English** | [Русский](README.ru.md)
 
-# doitvac
+# DoItVac
 
 A minimal goal progress tracker for Android, built with Flutter. Add a goal, log what you did today, see how it adds up.
 
