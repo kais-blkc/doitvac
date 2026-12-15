@@ -6,6 +6,13 @@ A minimal goal progress tracker for Android, built with Flutter. Add a goal, log
 
 No accounts, no backend, no ads. All data stays on the device.
 
+<p align="center">
+  <img src="docs/screenshots/home.png" width="200" alt="Goal list">
+  <img src="docs/screenshots/goal.png" width="200" alt="Goal progress and daily history">
+  <img src="docs/screenshots/edit.png" width="200" alt="Goal settings">
+  <img src="docs/screenshots/light.png" width="200" alt="Light theme">
+</p>
+
 ## Features
 
 - Goals in pages, km, hours or your own unit, with or without a finish line

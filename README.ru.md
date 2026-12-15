@@ -6,6 +6,13 @@
 
 Без аккаунтов, бэкенда и рекламы. Все данные остаются на телефоне.
 
+<p align="center">
+  <img src="docs/screenshots/home.png" width="200" alt="Список целей">
+  <img src="docs/screenshots/goal.png" width="200" alt="Прогресс цели и история по дням">
+  <img src="docs/screenshots/edit.png" width="200" alt="Настройка цели">
+  <img src="docs/screenshots/light.png" width="200" alt="Светлая тема">
+</p>
+
 ## Возможности
 
 - Цели в страницах, км, часах или своих единицах, с финишем или без
