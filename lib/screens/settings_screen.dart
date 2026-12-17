@@ -89,8 +89,88 @@ class SettingsScreen extends ConsumerWidget {
                 ),
               ),
             ],
+            const SizedBox(height: 32),
+            Text('Иконка', style: ts(13, color: p.muted)),
+            const SizedBox(height: 8),
+            const _IconPicker(),
           ],
         ),
+      ),
+    );
+  }
+}
+
+class _IconPicker extends ConsumerWidget {
+  const _IconPicker();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final selected = ref.watch(appIconProvider).value;
+    final p = context.p;
+
+    Widget tile(String id, String label) => Expanded(
+      child: Pressable(
+        scale: .94,
+        child: GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: () => ref.read(appIconProvider.notifier).select(id),
+          child: Semantics(
+            button: true,
+            selected: id == selected,
+            child: Column(
+              children: [
+                Container(
+                  padding: const EdgeInsets.all(3),
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(24),
+                    border: Border.all(
+                      color: id == selected ? p.ink : p.ink.withValues(alpha: 0),
+                      width: 2,
+                    ),
+                  ),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(19),
+                    child: Image.asset('assets/icons/$id.webp'),
+                  ),
+                ),
+                const SizedBox(height: 6),
+                Text(label, style: ts(13, color: id == selected ? p.ink : p.muted)),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+
+    final icons = appIcons.entries.toList();
+    return Container(
+      padding: const EdgeInsets.fromLTRB(10, 14, 10, 10),
+      decoration: BoxDecoration(
+        color: p.surface,
+        borderRadius: BorderRadius.circular(14),
+      ),
+      child: Column(
+        children: [
+          for (var row = 0; row < icons.length; row += 3) ...[
+            if (row > 0) const SizedBox(height: 14),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                for (final e in icons.skip(row).take(3)) ...[
+                  const SizedBox(width: 4),
+                  tile(e.key, e.value),
+                  const SizedBox(width: 4),
+                ],
+              ],
+            ),
+          ],
+          const SizedBox(height: 14),
+          Text(
+            'Иконка сменится, когда свернёшь приложение',
+            textAlign: TextAlign.center,
+            style: ts(13, color: p.muted),
+          ),
+        ],
       ),
     );
   }
